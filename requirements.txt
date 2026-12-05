@@ -1,7 +1,8 @@
-numpy
+numpy>=2.0
 scipy
 matplotlib
 joblib
 mpmath
 nbformat
 nbclient
+ipykernel
