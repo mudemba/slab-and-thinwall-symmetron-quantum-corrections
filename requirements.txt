@@ -1,0 +1,7 @@
+numpy
+scipy
+matplotlib
+joblib
+mpmath
+nbformat
+nbclient
