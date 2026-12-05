@@ -1,5 +1,5 @@
 # Code for *Quantum corrections to symmetron fifth forces for planar sources*
-
+[![DOI](https://zenodo.org/badge/github/1485002067.svg)](https://doi.org/10.5281/zenodo.24871950)
 This repository contains the code for
 
 > P. Millington and M. Udemba, *Quantum corrections to symmetron fifth forces for planar sources*, [arXiv:2606.28423](https://arxiv.org/abs/2606.28423).
