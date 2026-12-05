@@ -1,4 +1,4 @@
-# Code for the revised manuscript
+# Code for 'Quantum corrections to symmetron fifth forces for planar sources'
 
 * `slab.ipynb` generates **all figures and tables of the paper**. It is organised in four parts:
   1. *Slab solver*: classical profile, Heun/Legendre modes, spectrum, Green's function, renormalised tadpole (vacuum and density pseudo-counterterms), one-loop mean field, connected contribution, and the reparametrisation to fixed physical parameters. Everything is a function of a background object, and `solve_slab(rho0_tilde, X, alpha)` runs the whole pipeline. Each step is demonstrated, with cross-checks, for the parameters in the "Global Variables" cell (rho0_tilde = 5.04, mu R = 1, alpha = 0.5).
